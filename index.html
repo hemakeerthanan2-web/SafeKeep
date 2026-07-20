@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+<title>SafeKeep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+    <h2>SafeKeep</h2>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Never Lose a Receipt Again</h1>
+
+    <p>
+        Store receipts, track warranties and get reminders before they expire.
+    </p>
+</section>
+<section class="features">
+
+    <div class="card" onclick="scanReceipts()">
+        <h3>📸 Scan Receipts</h3>
+        <p>Save receipts digitally in seconds.</p>
+    </div>
+
+    <div class="card" onclick="warrantyAlerts()">
+        <h3>🔔 Warranty Alerts</h3>
+        <p>Get reminded before your warranty expires.</p>
+    </div>
+
+    <div class="card" onclick="secureStorage()">
+        <h3>🔒 Secure Storage</h3>
+        <p>Keep all receipts in one safe place.</p>
+    </div>
+
+</section>
+
+<div class="form" id="receiptForm">
+
+    <input type="text" id="product" placeholder="Product Name">
+
+    <input type="date" id="date">
+
+    <input type="number" id="warranty" placeholder="Warranty (Months)">
+    <button onclick="saveReceipt()">
+        Save Receipt
+    </button>
+
+    <h2>Saved Receipts</h2>
+
+    <ul id="receiptList"></ul>
+
+</div>
+<footer>
+    © 2026 SafeKeep | Built by Keerthana
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
